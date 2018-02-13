@@ -4,6 +4,7 @@
 * Vytautas Strimaitis
 * Margiris Strakšys
 * Gabrielė Saletytė
+* Mantas Petrikas (nuotoliniu būdu)
 
 ### Susitikimo tema
 TODO
