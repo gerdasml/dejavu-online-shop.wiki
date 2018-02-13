@@ -1,4 +1,3 @@
-# Komanda
 Komandos pavadinimas - **dejavu**.
 
 Komandos nariai:
