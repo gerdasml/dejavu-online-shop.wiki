@@ -1,1 +1,0 @@
-This section holds all the logs from our team meetings.
