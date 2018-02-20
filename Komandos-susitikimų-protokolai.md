@@ -13,7 +13,10 @@
 * Reikalavimų peržiūra
 
 ## Susitikimo rezultatai
-* 
+* Įvykdyta projekto startavimo fazė - komandos nariai pasiskirstė rolėmis, iškėlė projekto siekiamus tikslus bei nusprendė, kokie duomenys bus renkami projekto metu.
+* Strategijos aptarimo metu nuspręsta dirbti iteracijomis, sutartas iteracijų periodiškumas, projektų užduočių organizavimo tvarka.
+* Nutarta naudoti Spring technologinę platformą sistemai kurti bei React.js biblioteką prezentaciniam sluoksniui.
+* Peržiūrėti užsakovo pateikti reikalavimai, buvo keliamos diskusijos dėl kiekvieno neaiškaus punkto. Neaiškumai susižymėti ir tuo remiantis paruošti klausimai užsakovui.
 
 ## Protokolas
 ### Startavimas
@@ -45,7 +48,7 @@ Kokią naudojam technologiją? Norėtųsi naudoti C#, tačiau tik Gabrielė yra 
 
 Spring+React:
 * Kodas: https://github.com/spring-guides/tut-react-and-spring-data-rest/blob/master/basic/pom.xml
-* Tutorial: https://spring.io/guides/tutorials/react-and-spring-data-rest/
+* Tutorial pasiskaitymui: https://spring.io/guides/tutorials/react-and-spring-data-rest/
 
 ### Reikalavimų peržiūra
 Klausimai dėl reikalavimų:
