@@ -1,4 +1,3 @@
-# 2018-02-20
 ## Dalyviai
 * Gerda Šimoliūnaitė
 * Vytautas Strimaitis
