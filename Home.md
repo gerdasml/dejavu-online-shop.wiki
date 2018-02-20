@@ -1,1 +1,1 @@
-Welcome to the dejavu-online-shop wiki!
+Šiuose puslapiuose talpinama informacija apie komandos **dejavu** vykdomą Programų Sistemų Kūrimo projektą.
