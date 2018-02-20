@@ -1,3 +1,4 @@
+  * [Home](./Home)
   * [Komanda](./Komanda)
   * [Reikalavimai](./Reikalavimai)
   * [Komandos susitikimų protokolai](./Komandos-susitikimų-protokolai)
