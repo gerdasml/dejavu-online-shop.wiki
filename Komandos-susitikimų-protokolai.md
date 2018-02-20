@@ -1,0 +1,1 @@
+Komandos susitikimai vykdomi kiekvieną antradienį 15:30.
