@@ -12,17 +12,19 @@
 * Projekto struktūra
 * Projekto valdymo įrankio pasirinkimas
 * Reikalavimų tikslinimas ir patikslintų reikalavimų peržiūra
-* Užduočių rengimas
 
 ## Susitikimo rezultatai
-* ...
+* Nuspręsta "frontend" programavimui naudoti TypeScript programavimo kalbą vietoj JavaScript.
+* Pradėta diskusija dėl galimos projekto struktūros (skaidymo į modulius), tačiau dėl klausimo svarbos ir sudėtingumo nuspręsta sprendimą atidėti atskiram komandos susitikimui.
+* Nuspręsta išbandyti ZenHub projektų valdymo įrankį.
+* Peržiūrėti užsakovo pateikti atsakymai į klausimus dėl reikalavimų. Jais remiantis sudarytas patikslintas reikalavimų sąrašas.
 
 ## Protokolas
 ### Frontend technologija
 Siūloma vietoj Javascript naudoti Typescript programavimo kalbą. Siūlymui pritarė 5/5 nariai. Iš to kyla užduotis - išsiaiškinti, kaip sukonfigūruoti projektą, kad būtų įgalintas TypeScript naudojimas.
 
 ### Projekto struktūra
-Siūloma aptarti, į kokius modulius / sluoksnius bus skirstomas projekto kodas.
+Siūloma aptarti, į kokius modulius / sluoksnius bus skirstomas projekto kodas. Užduotis didelė ir svarbi, tad perkeliama į atskirą, specialiai tam skirtą komandos susitikimą.
 
 ### Projekto valdymo įrankio pasirinkimas
 Pateiktas pasiūlymas kaip projekto valdymo įrankį naudoti ZenHub. Jo privalumai:
@@ -30,12 +32,10 @@ Pateiktas pasiūlymas kaip projekto valdymo įrankį naudoti ZenHub. Jo privalum
 * Galima kurti "Epics" - didesnes užduotis, kurios gali turėti sub-užduotis.
 * Turi naršyklės įskiepį, kuris leidžia tiesiai GitHub'e matyti užduočių Kanban lentą.
 
+Įvertinus įrankio teikiamą naudą, nuspręsta pabandyti jį naudoti.
+
 ### Reikalavimų tikslinimas ir peržiūra
 Po paskutinio susitikimo užsakovui pateiktiems klausimams buvo gauti atsakymai. Jais remiantis parašyti patikslinti reikalavimai (kitame dokumente).
-
-### Užduočių rengimas
-
-
 
 ## Klausimai užsakovui.
 
