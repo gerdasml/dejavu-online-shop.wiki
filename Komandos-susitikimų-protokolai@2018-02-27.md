@@ -35,8 +35,9 @@ Po paskutinio susitikimo užsakovui pateiktiems klausimams buvo gauti atsakymai.
 
 
 
-## Klausimai.
+## Klausimai užsakovui.
 
-Kokias paskyros detales galima redaguoti?
-Kas kiek prekių yra rodoma viename puslapyje? 
-Kokie filtrai gali būti taikomi prekėms?
+* Kokias naudotojo paskyros detales galima redaguoti?
+* Kas kiek prekių yra rodoma viename puslapyje? Ar puslapių kiekis turėtų būti fikstuotas ar jį galimą keisti? [Gal šitą galime ir mes patys nuspresti?] 
+* Kokie filtrai gali būti taikomi prekėms? 
+* Ar pirkėjas ir sistemos naudotojas yra tapačios savokos? [Kaip ir obvious kad taip?]
