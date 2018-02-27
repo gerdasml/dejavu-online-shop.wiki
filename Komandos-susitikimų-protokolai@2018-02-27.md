@@ -32,3 +32,11 @@ Pateiktas pasiūlymas kaip projekto valdymo įrankį naudoti ZenHub. Jo privalum
 Po paskutinio susitikimo užsakovui pateiktiems klausimams buvo gauti atsakymai. Jais remiantis parašyti patikslinti reikalavimai (kitame dokumente).
 
 ### Užduočių rengimas
+
+
+
+## Klausimai.
+
+Kokias paskyros detales galima redaguoti?
+Kas kiek prekių yra rodoma viename puslapyje? 
+Kokie filtrai gali būti taikomi prekėms?
