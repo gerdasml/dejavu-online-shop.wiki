@@ -10,7 +10,6 @@
 * Projekto struktūra
 * Projekto valdymo įrankio pasirinkimas
 * Reikalavimų tikslinimas ir patikslintų reikalavimų peržiūra
-* Užduočių rengimas
 
 ## Susitikimo rezultatai
 * ...
@@ -30,10 +29,6 @@ Pateiktas pasiūlymas kaip projekto valdymo įrankį naudoti ZenHub. Jo privalum
 
 ### Reikalavimų tikslinimas ir peržiūra
 Po paskutinio susitikimo užsakovui pateiktiems klausimams buvo gauti atsakymai. Jais remiantis parašyti patikslinti reikalavimai (kitame dokumente).
-
-### Užduočių rengimas
-
-
 
 ## Klausimai užsakovui.
 
