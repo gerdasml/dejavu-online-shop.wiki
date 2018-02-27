@@ -1,4 +1,7 @@
-# Pirminiai reikalavimai
+# Patikslinti reikalavimai (2018-02-27)
+
+
+# Poreikiai
 Užsakovas: įmonė importuoja įvairius produktus ir parduoda juos platintojams, kurie prekes parduoda savo parduotuvių tinkluose. Įmonės vadovybė nusprendė, kad reikia plėsti įmonės veiklos sritis – pradėti ir patiems pardavinėti savo importuojamas prekes (internetu). Buvo pasirinktas variantas nusipirkti elektroninės prekybos sistemos kūrimo paslaugas, o ne naudoti vieną iš rinkoje jau esančių produktų.
 
 **Reikiamas funkcionalumas:**
