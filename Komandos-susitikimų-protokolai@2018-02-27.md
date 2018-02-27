@@ -1,3 +1,5 @@
+## Dokumentai
+* [Susitikimo protokolo dokumentas](documents/susitikimo_protokolas_2018_02_27.docx)
 ## Dalyviai
 * Gerda Šimoliūnaitė
 * Vytautas Strimaitis
