@@ -1,26 +1,46 @@
 # Patikslinti reikalavimai (2018-02-27)
-1. Vartotojas gali susikurti paskyrą pateikdamas elektroninį paštą bei slaptažodį.
-1. Vartotojas gali prisijungti prie sistemos naudodamas savo sukurtą paskyrą.
-1. Vartotojas gali redaguoti savo paskyrą.
-1. Sistemoje yra galimybė peržiūrėti prekes.
-1. Prekės atvaizduojamos pagal kategorijas.
-1. Jei sąraše prekių daug, prekių sąrašas skaidomas į puslapius.
-1. Sistema suteikia galimybę filtruoti, kokios prekės atvaizduojamos.
-1. Bet kuris vartotojas (net ir neprisijungęs) gali įdėti prekes į savo krepšelį bei jas iš ten išimti.
-1. Vartotojas gali pirkti prekes, esančias jo krepšelyje.
-1. Vartotojas gali peržiūrėti savo pirkimų istoriją.
-1. Vartotojo unikalus identifikatorius yra jo elektroninio pašto adresas.
-1. Administratorius gali prisijungti prie sistemos naudodamas specialų svetainės adresą.
-1. Administratorius gali peržiūrėti prekių sąrašą.
-1. Administratorius gali peržiūrėti pirkėjų sąrašą.
-1. Administratorius gali blokuoti pasirinktą pirkėją.
-1. Administratorius gali atblokuoti užblokuotą pirkėją.
-1. Pirkėjų sąraše atvaizduojamai pirkėjų elektroninio pašto adresai, užsakymų skaičius, bandra užsakymo suma, vidutinė užsakymo suma.
-1. Pirkėjų sąraše galima atsidaryti detalesnį pirkėjo langą.
-1. Detalesniame pirkėjo lange vaizduojama visa pirkėjo užsakymų istorija.
-1. Administratorius gali vykdyti užsakymą, t.y. keisti jo būsenas.
-1. Galimos užsakymo būsenos: priimtas (po pavykusio mokėjimo), renkamas, išsiųstas, pristatytas.
-1. 
+Kodų prasmės:
+* `VaR` - vartotojo reikalavimas
+* `AdR` - administratoriaus reikalavimas
+* `PrR` - prekės reikalavimas
+* `BR` - bendrasis reikalavimas
+
+| Kodas | Reikalavimas | Svarba | Komentaras
+--------|--------------|--------|------------
+VaR1 | Vartotojas gali susikurti paskyrą sistemoje | Būtinas
+VaR1.1 | Kuriant paskyrą būtina nurodyti elektroninio pašto adresą bei slaptažodį | Būtinas
+VaR2 | Vartotojas gali prisijungti prie sistemos naudodamas savo sukurtą paskyrą | Būtinas
+VaR3 | Vartotojas gali redaguoti savo paskyrą | Būtinas | Kas sudaro paskyrą? Ką galima redaguoti?
+VaR4 | Vartotojas gali pirkti prekes, esančias jo krepšelyje | Būtinas
+VaR5 | Vartotojas gali peržiūrėti savo pirkimų istoriją | Būtinas
+VaR6 | Vartotoją turi būti galima unikaliai identifikuoti pagal jo elektroninio pašto adresą | Būtinas
+VaR7 | Vartotojas gali įdėti prekes į savo krepšelį bei jas iš ten išimti | Būtinas
+VaR8 | Vartotojas nebūtinai turi būti prisijungęs, kad galėtų dėti prekes į krepšelį | Būtinas
+VaR9 | Prieš atliekant pirkimą vartotojas privalo prisijungti | Būtinas
+AdR1 | Administratorius gali prisijungti prie sistemos naudodamas specialų svetainės adresą | Būtinas
+AdR2 | Administratorius gali peržiūrėti prekių sąrašą | Būtinas
+AdR3 | Administratorius gali peržiūrėti pirkėjų sąrašą | Būtinas
+AdR3.1 | Pirkėjų sąraše atvaizduojami pirkėjų elektroninio pašto adresai, užsakymų skaičius, bendra užsakymo suma, vidutinė užsakymo suma | Būtinas
+AdR3.2 | Pirkėjų sąraše galime atsidaryti detalesnį pirkėjo langą | Būtinas
+AdR3.3 | Detalesniame pirkėjo lange vaizduojama visa pirkėjo užsakymų istorija | Būtinas
+AdR4 | Administratorius gali blokuoti pasirinktą pirkėją | Būtinas
+AdR5 | Administratorius gali atblokuoti užblokuotą pirkėją | Būtinas
+AdR6 | Administratorius gali vykdyti užsakymą, t.y. keisti jo būsenas | Būtinas
+AdR6.1 | Galimos užsakymo būsenos: priimtas (po pavykusio mokėjimo), renkamas, išsiųstas, pristatytas | Būtinas
+AdR7 | Administratorius gali prisijungti kaip paprastas vartotojas naudodamas tą patį el. pašto adresą | Būtinas
+PrR1 | Sistemoje yra galimybė peržiūrėti prekes | Būtinas
+PrR2 | Prekės skirstomos į kategorijas | Pageidaujamas | Kokios gali būti kategorijos? Ar kategorizuoja administratorius?
+PrR3 | Prekės atvaizduojamos pagal kategorijas | Pageidaujamas
+PrR4 | Jei sąraše prekių daug, prekių sąrašas skaidomas į puslapius | Būtinas | Kiek prekių per puslapį? Ar tas skaičiu fiksuotas ar jį galima keisti?
+PrR5 | Galima filtruoti, kokios prekės atvaizduojamos | Būtinas | Kokie galimi filtrai?
+PrR6 | Galima prekių sąrašą importuoti bei eksportuoti Excel formatu | Pageidaujamas | Kokio formato lentelės Excel?
+PrR6.1 | Vykdant prekių importą ar eksportą turi būti galima naudotis sistema (kurti, redaguoti prekes) | Pageidaujamas | Reiktų patikslinimo dėl "naudotis sistema"
+PrR7 | Prekėms gali būti suteikiamos nuolaidos | Pageidaujamas | Kokios nuolaidos (su kodu, visoms tam tikro tipo prekėms, tam tikriems vartotojams, tam tikrą dieną, ...)?
+PrR8 | Prekės gali turėti požymius | Pageidaujamas | Kokie galimi požymiai?
+PrR9 | Šalia prekės aprašymo turi būti rodoma prekės nuotrauka | Pageidaujamas
+BR1 | Vartotojo pirkinių krepšelis turi būti saugojamas ir pasiekiamas kituose įrenginiuose | Būtinas
+BR2 | Svetainės dizainas turi būti pritaikytas mobiliems įrenginiams | Pageidaujamas
+BR3 | Apsipirkimą turi būti galima įvertinti | Pageidaujamas | Ar vertinamos konkrečios prekės, ar visa apsipirkimo patirtis bendrai?
 
 # Poreikiai
 Užsakovas: įmonė importuoja įvairius produktus ir parduoda juos platintojams, kurie prekes parduoda savo parduotuvių tinkluose. Įmonės vadovybė nusprendė, kad reikia plėsti įmonės veiklos sritis – pradėti ir patiems pardavinėti savo importuojamas prekes (internetu). Buvo pasirinktas variantas nusipirkti elektroninės prekybos sistemos kūrimo paslaugas, o ne naudoti vieną iš rinkoje jau esančių produktų.
