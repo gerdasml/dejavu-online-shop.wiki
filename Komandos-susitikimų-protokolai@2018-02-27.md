@@ -27,6 +27,8 @@ Pateiktas pasiūlymas kaip projekto valdymo įrankį naudoti ZenHub. Jo privalum
 * Galima kurti "Epics" - didesnes užduotis, kurios gali turėti sub-užduotis.
 * Turi naršyklės įskiepį, kuris leidžia tiesiai GitHub'e matyti užduočių Kanban lentą.
 
+Įvertinus įrankio teikiamą naudą, nuspręsta pabandyti jį naudoti.
+
 ### Reikalavimų tikslinimas ir peržiūra
 Po paskutinio susitikimo užsakovui pateiktiems klausimams buvo gauti atsakymai. Jais remiantis parašyti patikslinti reikalavimai (kitame dokumente).
 
