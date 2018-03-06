@@ -38,3 +38,7 @@ Susitikimo metu komandos nariai apsitarė, ką siekiama nuveikti antrosios itera
     * Užtikrinti nuolatinės integracijos mechanizmą
 * Aptarti verslo logiką
 * Ieškoti netikslumų reikalavimuose ir juos tikslinti su užsakovu
+
+Taip pat, diskusijų metu kilo dar kelios naujos idėjos:
+* Nusibraižyti klasių diagramą, kad projektas nebūtų vykdomas palaidai ir būtų galima dar tiksliau išsiaiškinti reikalavimus.
+* Sukurti vartotojo sąsajos maketą, kuris leistų geriau su užsakovu suderinti, kaip viskas turėtų atrodyti.
