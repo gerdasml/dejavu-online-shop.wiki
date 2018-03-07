@@ -3,7 +3,7 @@ Sistema naudoja duomenų bazę saugoti visiems su sistema susijusiems duomenims.
 Žemiau pateikiama duomenų bazės struktūra.
 
 ## Vartotojai ir prisijungimai
-Su vartotojai susijusiai informacijai saugoti duomenų bazėje naudojamas dvi lentelės:
+Su vartotojais susijusiai informacijai saugoti duomenų bazėje naudojamos dvi lentelės:
 
 ![Vartotojų lentelės](./images/diagrams/db_user/diagram.png)
 
