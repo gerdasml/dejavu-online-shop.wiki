@@ -1,5 +1,6 @@
 ## Dokumentai
 * [Susitikimo protokolo dokumentas](documents/susitikimo_protokolas_2018_03_13.docx)
+* [Klausimų užsakovui dokumentas](documents/klausimai_uzsakovui_2018_03_13.docx)
 ## Dalyviai
 * Gerda Šimoliūnaitė
 * Vytautas Strimaitis
