@@ -1,6 +1,6 @@
 ## 1. Peržiūrėti tam tikros kategorijos prekes
 
-1. Pradiniame puslapyje paspausti ant sth1(nuspalvinta raudona spalva) ant kategorijų sąrašo.
+1. Pradiniame puslapyje paspausti ant "sth1" (nuspalvinta raudona spalva) ant kategorijų sąrašo.
 1. Atsidariusiame subkategorijų sąraše paspausti ant pirmos vaizduojamos subsub kategorijos (ji bus nuspalvinta raudona spalva).
 
 ## 2. Peržiūrėti konkrečios prekės aprašymą
@@ -58,4 +58,4 @@
 * Kategorijos
 * Prisijungusio vartotojo miniatiūra
 
-1. Visų prekių atvaizdavimas bus su puslapiavimu. Makete to nepavyko realizuoti.
+2. Visų prekių atvaizdavimas bus su puslapiavimu. Makete to nepavyko realizuoti.
