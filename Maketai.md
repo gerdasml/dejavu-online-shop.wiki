@@ -1,4 +1,4 @@
-#2018-03-13
+# 2018-03-13
 *Pastaba: dar neparengti maketai administratoriaus langams.*
 
 [Maketas](documents/2018_03_13_maketas.pdf)
