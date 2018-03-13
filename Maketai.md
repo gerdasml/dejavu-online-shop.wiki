@@ -1,3 +1,8 @@
+#2018-03-13
+*Pastaba: dar neparengti maketai administratoriaus langams.*
+
+[Maketas](documents/2018_03_13_maketas.pdf)
+
 ## 1. Peržiūrėti tam tikros kategorijos prekes
 
 1. Pradiniame puslapyje paspausti ant "sth1" (nuspalvinta raudona spalva) ant kategorijų sąrašo.
