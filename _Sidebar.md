@@ -6,6 +6,8 @@
     * [2018 02 27](./Komandos-susitikimų-protokolai%402018-02-27)
     * [2018 03 06](./Komandos-susitikimų-protokolai%402018-03-06)
     * [2018 03 13](./Komandos-susitikimų-protokolai%402018-03-13)
+  * [Architektūra](./Architektūra)
+    * [Moduliai](./Architektūra%40Moduliai)
   * [Duomenų bazė](./Duomenų-bazė)
   * [Maketai](./Maketai)
 

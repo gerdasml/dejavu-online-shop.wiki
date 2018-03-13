@@ -1,0 +1,1 @@
+Šiame skyriuje aprašoma sistemos architektūra.
