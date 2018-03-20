@@ -1,3 +1,61 @@
+# Patikslinti reikalavimai (2018-03-20)
+Kodų prasmės:
+* `VaR` - vartotojo reikalavimas
+* `AdR` - administratoriaus reikalavimas
+* `PrR` - prekės reikalavimas
+* `BR` - bendrasis reikalavimas
+
+| Kodas | Reikalavimas | Svarba | Komentaras
+--------|--------------|--------|------------
+VaR1 | Vartotojas gali susikurti paskyrą sistemoje | Būtinas
+VaR1.1 | Kuriant paskyrą būtina nurodyti elektroninio pašto adresą bei slaptažodį
+VaR2 | Vartotojas gali prisijungti prie sistemos naudodamas savo sukurtą paskyrą | Būtinas
+VaR3 | Vartotojas gali redaguoti savo paskyrą | Būtinas | Kas sudaro paskyrą? Ką galima redaguoti?
+VaR4 | Vartotojas gali pirkti prekes, esančias jo krepšelyje | Būtinas
+VaR5 | Vartotojas gali peržiūrėti savo pirkimų istoriją | Būtinas
+VaR6 | Vartotoją turi būti galima unikaliai identifikuoti pagal jo elektroninio pašto adresą | Būtinas
+VaR7 | Vartotojas gali įdėti prekes į savo krepšelį bei jas iš ten išimti | Būtinas
+VaR8 | Vartotojas nebūtinai turi būti prisijungęs, kad galėtų dėti prekes į krepšelį | Būtinas
+VaR9 | Prieš atliekant pirkimą vartotojas privalo prisijungti | Būtinas
+AdR1 | Administratorius gali prisijungti prie sistemos naudodamas specialų svetainės adresą | Būtinas
+AdR2 | Administratorius gali peržiūrėti prekių sąrašą | Būtinas
+AdR3 | Administratorius gali peržiūrėti pirkėjų (registruotų vartotojų) sąrašą | Būtinas
+AdR3.1 | Pirkėjų sąraše atvaizduojami pirkėjų elektroninio pašto adresai, užsakymų skaičius, bendra užsakymo suma, vidutinė užsakymo suma
+AdR3.2 | Pirkėjų sąraše galime atsidaryti detalesnį pirkėjo langą
+AdR3.3 | Detalesniame pirkėjo lange vaizduojama visa pirkėjo užsakymų istorija
+AdR4 | Administratorius gali blokuoti pasirinktą pirkėją | Būtinas
+AdR5 | Administratorius gali atblokuoti užblokuotą pirkėją | Būtinas
+AdR6 | Administratorius gali vykdyti užsakymą, t.y. keisti jo būsenas | Būtinas
+AdR6.1 | Galimos užsakymo būsenos: priimtas (po pavykusio mokėjimo), renkamas, išsiųstas, pristatytas
+AdR7 | Administratorius gali prisijungti kaip paprastas vartotojas naudodamas tą patį el. pašto adresą | Būtinas
+PrR1 | Sistemoje yra galimybė peržiūrėti prekes | Būtinas
+PrR2 | Prekės skirstomos į kategorijas | Pageidaujamas
+PrR2.1 | Kategorijas konfigūruoja administratorius
+PrR2.2 | Kiekviena kategorija gali turėti nulį ar daugiau subkategorijų
+PrR3 | Prekės atvaizduojamos pagal kategorijas | Pageidaujamas
+PrR4 | Jei sąraše prekių daug, prekių sąrašas skaidomas į puslapius | Būtinas | Kiek prekių per puslapį? Ar tas skaičiu fiksuotas ar jį galima keisti?
+PrR5 | Galima filtruoti, kokios prekės atvaizduojamos | Būtinas | Kokie galimi filtrai?
+PrR6 | Galima prekių sąrašą importuoti bei eksportuoti Excel formatu | Pageidaujamas | Kokio formato lentelės Excel?
+PrR6.1 | Vykdant prekių importą ar eksportą turi būti galima naudotis sistema (kurti, redaguoti prekes) | | Reiktų patikslinimo dėl "naudotis sistema"
+PrR6.2 | Jei importo metu įvyksta klaida, rodomas papildomas peržiūros bei redagavimo langas, leidžiantis patikslinti duomenis
+PrR7 | Prekėms gali būti suteikiamos nuolaidos | Pageidaujamas | Kokios nuolaidos (su kodu, visoms tam tikro tipo prekėms, tam tikriems vartotojams, tam tikrą dieną, ...)?
+PrR7.1 | Nuolaidos gali būti suteikiamos vienai prekei
+PrR7.2 | Nuolaidos gali būti suteikiamos prekių grupei
+PrR7.3 | Nuolaidos gali būti suteikiamos visoms prekėms
+PrR7.4 | Nuolaida turi galiojimo pradžios ir pabaigos datas 
+PrR7.5 | Nuolaida gali būti procentinė arba absoliuti
+PrR7.6 | Jei prekei vienu metu yra sukurta daugiau nei viena nuolaida, galioja ta, kuri duoda mažiausią galutinę kainą
+PrR8 | Prekės gali turėti požymius | Pageidaujamas
+PrR8.1 | Prekės požymiai vienodi visai kategorijai
+PrR9 | Šalia prekės aprašymo turi būti rodoma prekės nuotrauka | Pageidaujamas
+BR1 | Vartotojo pirkinių krepšelis turi būti saugojamas ir pasiekiamas kituose įrenginiuose | Būtinas
+BR2 | Svetainės dizainas turi būti pritaikytas mobiliems įrenginiams | Pageidaujamas
+BR3 | Apsipirkimą turi būti galima įvertinti | Pageidaujamas
+BR3.1 | Apsipirkimo vertinimą sudaro balas (nuo vieno iki penkių) bei laisvos formos tekstas
+BR3.2 | Pirkėjui siūloma įvertinti apsipirkimą tada, kai jo užsakymo būsena pasikeičia į "pristatytas"
+BR4 | Puslapis pateikiamas lietuvių arba anglų kalba | Būtinas
+
+
 # Patikslinti reikalavimai (2018-02-27)
 Kodų prasmės:
 * `VaR` - vartotojo reikalavimas
