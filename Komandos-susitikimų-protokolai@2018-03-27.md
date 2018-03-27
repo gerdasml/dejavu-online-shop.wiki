@@ -14,7 +14,7 @@
 * Vartotojo sąsajos langų maršrutizavimo (angl. router) aptarimas
 
 ## Susitikimo rezultatai
-Susitikimo metu aptartas iteracijos užduočių progresas - 3 iteracijos, pirmosios savaitės, išsikeltų užduočių vykdymo progresas, vartotojo sąsajos langų skirtymas bei prekių kategorijų išskyrimas.
+Susitikimo metu aptartas iteracijos užduočių progresas - 3 iteracijos, pirmosios savaitės, išsikeltų užduočių vykdymo progresas, vartotojo sąsajos langų skirstymas bei prekių kategorijų išskyrimas.
 
 ## Protokolas
 Susitikimo metu buvo diskutuota visomis sutartomis temomis. Toliau pateikiamas glaustas susitikimo protokolas.
@@ -25,9 +25,10 @@ Susitikimo metu buvo diskutuota visomis sutartomis temomis. Toliau pateikiamas g
 	* Įgyvendinti URL kelių mechanizmą - skirtingi puslapiai turėtų turėti skirtingus URL adresus
 * 3 iteracijai iškelti ir pradėti vykdyti tikslai:
 	* Sukurti poraštę
-	* "Apie mus" langas
-    * Prisijungimo / Registracijos langas
-	* Pirkinių krepšelio mygtukas ir laikinas puslapis
+	* Sukurti „Apie mus“ langą
+	* Sukurti „Prisijungimo / Registracijos“ langą
+	* Sukurti „Pirkinių krepšelio mygtuką“ ir laikiną jo puslapį
+
 	
 ### Prekių kategorizavimo ir atvaizdavimo vartotojui tikslinimas bei implementavimas
 Susitikimo metu komandos nariai aptarė kaip turėtų atrodyti prekių kategorijų vaizdavimas parduotuvėje, kokios pirminės prekės bus vaizduojamos, bei į kokias kategorijas galima jas skirtyti.
