@@ -13,7 +13,7 @@
 * 4 iteracijos startavimas
 
 ## Susitikimo rezultatai
-Susitkimo metu buvo aptartos trečiosios iteracijos metu įvykdytos užduotys ir bendras iteracijos rezultatais. Taip pat išsikelti tikslai ketvirtajai iteracijai.
+Susitkimo metu buvo aptartos trečiosios iteracijos metu įvykdytos užduotys ir bendras iteracijos rezultatas. Taip pat išsikelti tikslai ketvirtajai iteracijai.
 
 ## Protokolas
 Susitikimo metu buvo diskutuota visomis sutartomis temomis. Toliau pateikiamas glaustas susitikimo protokolas.
