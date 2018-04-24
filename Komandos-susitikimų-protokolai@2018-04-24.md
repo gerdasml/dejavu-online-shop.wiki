@@ -36,6 +36,8 @@ Pradėtos šios užduotys:
 Nepradėtos užduotys:
 * Pirkinių krepšelio funkcionalumas serverio pusėje
 
+Bendrai paėmus, per ketvirtąją iteraciją buvo įvykdyta 22 užduotys. Per ankstesnes iteracijas buvo atlikta po 16 užduočių, tad iteraciją galima laikyti sėkminga.
+
 ### Likusių viso projekto užduočių aptarimas
 Kadangi projektui liko tik dvi pilnos iteracijos, komandos nariai nusprendė dar kartą peržvelgti reikalavimus ir nustatyti, kokios užduotys dar turi būti įvykdytos. Aptarimo užrašai pateikiami žemiau:
 
