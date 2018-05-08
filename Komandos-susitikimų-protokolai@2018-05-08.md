@@ -38,24 +38,26 @@ Per penktąją iteraciją buvo įvykdyti šie užsibrėžti tikslai:
     * Vartotojo užsakymų istorijos langas
 
 Įvykdytos papildomos užduotys:
-    * Prekės pridėjimo langas
-    * Pridėtos nuorodas į nuotraukas prekių objektuose
-    * Sukurta kategorijų pavyzdinė medžiaga 
+* Prekės pridėjimo langas
+* Pridėtos nuorodas į nuotraukas prekių objektuose
+* Sukurti kategorijų ir produktų pavyzdiniai duomenys
+
+Pradėtos vykdyti užduotys:
+* Jungti vartotojo sąsają ir API metodus (baigti visi jungimai išskyrus kategorijų ir produktų metodus, kurie dar tik pradėti)
 
 Nepradėtos užduotys:
-    * Jungti vartotojo sąsają ir API metodus
-    * Prekių įdėjimas į / išėmimas iš krepšelio
-    * Administratoriaus sąsajoje kategorijų langas
-    * Administratoriaus sąsajoje prekių langas
+* Prekių įdėjimas į / išėmimas iš krepšelio iš UI pusės
+* Administratoriaus sąsajoje kategorijų langas
+* Administratoriaus sąsajoje prekių langas
 
-Bendrai paėmus, per penktąją iteraciją buvo įvykdytos 35 užduotys. Šią iteraciją galima laikyti labai sėkminga, nes buvo atlikta daugiausia užduočių.
+Bendrai paėmus, per penktąją iteraciją buvo įvykdytos 38 užduotys. Šią iteraciją galima laikyti labai sėkminga, nes buvo atlikta daugiausia užduočių, o nepabaigtų liko ganėtinai nedaug, nors pradinė sprinto apimtis atrodė išties didelė.
 
 ### 6 iteracijos startavimas
 Komandos nariai nutarė, kad šeštosios iteracijos pagrindinis tikslas turėtų būti vartotojo pusės funkcionalumas. Išsikeltos šios užduotys:
 
 * Pabaigti penktojoje iteracijoje nepradėtas užduotis:
     * Jungti vartotojo sąsają ir API metodus
-    * Prekių įdėjimas į / išėmimas iš krepšelio
+    * Prekių įdėjimas į / išėmimas iš krepšelio iš UI pusės
     * Administratoriaus sąsajoje kategorijų langas
     * Administratoriaus sąsajoje prekių langas
 
