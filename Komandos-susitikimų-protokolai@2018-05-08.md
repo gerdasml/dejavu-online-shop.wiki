@@ -1,0 +1,61 @@
+## Dokumentai
+* [Susitikimo protokolo dokumentas](documents/2018_05_08_susitikimo_protokolas.docx)
+
+## Dalyviai
+* Gerda Šimoliūnaitė
+* Vytautas Strimaitis
+* Margiris Strakšys
+* Gabrielė Saletytė
+* Mantas Petrikas
+
+## Susitikimo temos
+* 5 iteracijos aptarimas
+* 6 iteracijos startavimas
+
+## Susitikimo rezultatai
+Susitikimo metu komandos nariai aptarė ir uždarė penktąją iteraciją ir startavo šeštąją iteraciją.
+
+## Protokolas
+Susitikimo metu buvo diskutuota visomis sutartomis temomis. Toliau pateikiamas glaustas susitikimo protokolas.
+
+### 5 iteracijos aptarimas
+Per penktąją iteraciją buvo įvykdyti šie užsibrėžti tikslai:
+* Vartotojo sąsajos užduotys:
+    * Krepšelio ir atskirų mokėjimo žingsnių langas
+    * Vartotojo profilio langas
+    * Pataisyti defektai, rasti registracijos API metode
+    * Atnaujintas mokėjimo API metodas
+* Serverio pusės užduotys:
+    * Pirkinių krepšelio funkcionalumas
+    * Užsakymų funkcionalumas
+    * Prekių požymiai serverio pusėje
+* Administratoriaus sąsajos užduotys:
+    * Sukurtas administratoriaus lango maketas
+    * Įgalintas atskiras prisijungimas specialiu adresu
+    * Prekės pridėjimo langas
+    * Vartotojų langas
+    * Užsakymų langas
+    * Vartotojo užsakymų istorijos langas
+
+Įvykdytos papildomos užduotys:
+    * Prekės pridėjimo langas
+    * Pridėtos nuorodas į nuotraukas prekių objektuose
+    * Sukurta kategorijų pavyzdinė medžiaga 
+
+Nepradėtos užduotys:
+    * Jungti vartotojo sąsają ir API metodus
+    * Prekių įdėjimas į / išėmimas iš krepšelio
+    * Administratoriaus sąsajoje kategorijų langas
+    * Administratoriaus sąsajoje prekių langas
+
+Bendrai paėmus, per penktąją iteraciją buvo įvykdytos 35 užduotys. Šią iteraciją galima laikyti labai sėkminga, nes buvo atlikta daugiausia užduočių.
+
+### 6 iteracijos startavimas
+Komandos nariai nutarė, kad šeštosios iteracijos pagrindinis tikslas turėtų būti vartotojo pusės funkcionalumas. Išsikeltos šios užduotys:
+
+* Pabaigti penktojoje iteracijoje nepradėtas užduotis:
+    * Jungti vartotojo sąsają ir API metodus
+    * Prekių įdėjimas į / išėmimas iš krepšelio
+    * Administratoriaus sąsajoje kategorijų langas
+    * Administratoriaus sąsajoje prekių langas
+
