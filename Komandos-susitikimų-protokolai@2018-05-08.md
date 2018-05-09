@@ -48,16 +48,19 @@ Pradėtos vykdyti užduotys:
 Nepradėtos užduotys:
 * Prekių įdėjimas į / išėmimas iš krepšelio iš UI pusės
 * Administratoriaus sąsajoje kategorijų langas
-* Administratoriaus sąsajoje prekių langas
+* Administratoriaus sąsajoje prekių sąrašo langas
 
 Bendrai paėmus, per penktąją iteraciją buvo įvykdytos 38 užduotys. Šią iteraciją galima laikyti labai sėkminga, nes buvo atlikta daugiausia užduočių, o nepabaigtų liko ganėtinai nedaug, nors pradinė sprinto apimtis atrodė išties didelė.
 
 ### 6 iteracijos startavimas
-Komandos nariai nutarė, kad šeštosios iteracijos pagrindinis tikslas turėtų būti vartotojo pusės funkcionalumas. Išsikeltos šios užduotys:
+Komandos nariai nutarė, kad šeštosios iteracijos pagrindinis tikslas turėtų būti vartotojo pusės funkcionalumas bei likusių papildomų reikalavimų įgyvendinimas. Išsikeltos šios užduotys:
 
 * Pabaigti penktojoje iteracijoje nepradėtas užduotis:
     * Jungti vartotojo sąsają ir API metodus
     * Prekių įdėjimas į / išėmimas iš krepšelio iš UI pusės
     * Administratoriaus sąsajoje kategorijų langas
-    * Administratoriaus sąsajoje prekių langas
-
+    * Administratoriaus sąsajoje prekių sąrašo langas
+* Apsipirkimo įvertinimas
+* Nuolaidų funkcionalumas
+* Prekių importavimas ir eksportavimas
+* Patikrinti, ar sistemoje įgyvendinami visi reikalavimai
