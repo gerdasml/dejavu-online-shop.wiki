@@ -35,7 +35,7 @@ AdR6.1 | Galimos užsakymo būsenos: priimtas (po pavykusio mokėjimo), renkamas
 AdR7 | Administratorius gali prisijungti kaip paprastas vartotojas naudodamas tą patį el. pašto adresą | Būtinas || &#x2705;
 PrR1 | Sistemoje yra galimybė peržiūrėti prekes | Būtinas || &#x274C;
 PrR2 | Prekės skirstomos į kategorijas | Pageidaujamas || &#x2705;
-PrR2.1 | Kategorijas konfigūruoja administratorius ||| &#x274C;
+PrR2.1 | Kategorijas konfigūruoja administratorius ||| &#x2705;
 PrR2.2 | Kiekviena kategorija gali turėti nulį ar daugiau subkategorijų ||| &#x2705;
 PrR3 | Prekės atvaizduojamos pagal kategorijas | Pageidaujamas || &#x274C;
 PrR4 | Jei sąraše prekių daug, prekių sąrašas skaidomas į puslapius | Būtinas | Kiek prekių per puslapį? Ar tas skaičiu fiksuotas ar jį galima keisti? | &#x274C;
