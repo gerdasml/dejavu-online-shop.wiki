@@ -19,7 +19,7 @@ Susitikimo metu komandos nariai aptarė šeštosios iteracijos eigą bei sutarė
 Susitikimo metu buvo diskutuota visomis sutartomis temomis. Toliau pateikiamas glaustas susitikimo protokolas.
 
 ### Iteracijos eigos aptarimas
-Susitikimo metu komandos nariai aptarė, kurios iteracijos užduotys jau įvykdytos, kas dar nebaigta ir kas net nepradėta.
+Susitikimo metu komandos nariai aptarė, kurios iteracijos užduotys jau įvykdytos, kas dar nebaigta ir kas nepradėta.
 
 Įvykdytos šios užduotys:
 * Jungti vartotojo sąsają ir API metodus
