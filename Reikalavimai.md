@@ -45,8 +45,8 @@ PrR2.2 | Kiekviena kategorija gali turėti nulį ar daugiau subkategorijų ||| &
 PrR3 | Prekės atvaizduojamos pagal kategorijas | Pageidaujamas || &#x2705;
 PrR4 | Jei sąraše prekių daug, prekių sąrašas skaidomas į puslapius | Būtinas | Kiek prekių per puslapį? Ar tas skaičiu fiksuotas ar jį galima keisti? | &#x274C;
 PrR5 | Galima filtruoti, kokios prekės atvaizduojamos | Būtinas | Kokie galimi filtrai? | &#x274C;
-PrR6 | Galima prekių sąrašą importuoti bei eksportuoti Excel formatu | Pageidaujamas | Kokio formato lentelės Excel? | &#x231B;
-PrR6.1 | Vykdant prekių importą ar eksportą turi būti galima naudotis sistema (kurti, redaguoti prekes) | | Reiktų patikslinimo dėl "naudotis sistema" | &#x231B;
+PrR6 | Galima prekių sąrašą importuoti bei eksportuoti Excel formatu | Pageidaujamas | Kokio formato lentelės Excel? | &#x2705;
+PrR6.1 | Vykdant prekių importą ar eksportą turi būti galima naudotis sistema (kurti, redaguoti prekes) | | Reiktų patikslinimo dėl "naudotis sistema" | &#x2705;
 PrR6.2 | Jei importo metu įvyksta klaida, rodomas papildomas peržiūros bei redagavimo langas, leidžiantis patikslinti duomenis ||| &#x231B;
 PrR7 | Prekėms gali būti suteikiamos nuolaidos | Pageidaujamas | Kokios nuolaidos (su kodu, visoms tam tikro tipo prekėms, tam tikriems vartotojams, tam tikrą dieną, ...)? | &#x274C;
 PrR7.1 | Nuolaidos gali būti suteikiamos vienai prekei ||| &#x274C;
