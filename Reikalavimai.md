@@ -3,6 +3,75 @@
 * [2018-03-13](documents/2018_03_13_uzsakovo_atsakymai.docx)
 * [2018-05-11](documents/2018_05_11_uzsakovo_atsakymai.docx)
 
+# Patikslinti reikalavimai (2018-05-21)
+Kodų prasmės:
+* `VaR` - vartotojo reikalavimas
+* `AdR` - administratoriaus reikalavimas
+* `PrR` - prekės reikalavimas
+* `BR` - bendrasis reikalavimas
+
+Būsenos:
+* &#x2705; - įvykdytas
+* &#x274C; - neįvykdytas
+* &#x231B; - vykdomas
+
+| Kodas | Reikalavimas | Svarba | Komentaras | Būsena
+--------|--------------|--------|------------|--------
+VaR1 | Vartotojas gali susikurti paskyrą sistemoje | Būtinas || &#x2705;
+VaR1.1 | Kuriant paskyrą būtina nurodyti elektroninio pašto adresą bei slaptažodį ||| &#x2705;
+VaR2 | Vartotojas gali prisijungti prie sistemos naudodamas savo sukurtą paskyrą | Būtinas ||&#x2705;
+VaR3 | Vartotojas gali redaguoti savo paskyrą | Būtinas | |&#x2705;
+VaR4 | Vartotojas gali pirkti prekes, esančias jo krepšelyje | Būtinas ||&#x2705;
+VaR5 | Vartotojas gali peržiūrėti savo pirkimų istoriją | Būtinas ||&#x2705;
+VaR6 | Vartotoją turi būti galima unikaliai identifikuoti pagal jo elektroninio pašto adresą | Būtinas ||&#x2705;
+VaR7 | Vartotojas gali įdėti prekes į savo krepšelį bei jas iš ten išimti | Būtinas || &#x2705;
+VaR8 | Vartotojas nebūtinai turi būti prisijungęs, kad galėtų dėti prekes į krepšelį | Būtinas ||&#x231B;
+VaR8.1 | Jei vartotojas turi prekių krepšelyje būdamas neprisijungęs ir tada prisijungia, turimas krepšelis jungiamas su saugomu sistemoje. |||&#x231B;
+VaR9 | Prieš atliekant pirkimą vartotojas privalo prisijungti | Būtinas ||&#x2705;
+AdR1 | Administratorius gali prisijungti prie sistemos naudodamas specialų svetainės adresą | Būtinas ||&#x2705;
+AdR2 | Administratorius gali peržiūrėti prekių sąrašą | Būtinas || &#x2705;
+AdR3 | Administratorius gali peržiūrėti pirkėjų (registruotų vartotojų) sąrašą | Būtinas || &#x2705;
+AdR3.1 | Pirkėjų sąraše atvaizduojami pirkėjų elektroninio pašto adresai, užsakymų skaičius, bendra užsakymo suma, vidutinė užsakymo suma ||| &#x2705;
+AdR3.2 | Pirkėjų sąraše galime atsidaryti detalesnį pirkėjo langą |||&#x2705;
+AdR3.3 | Detalesniame pirkėjo lange vaizduojama visa pirkėjo užsakymų istorija |||&#x2705;
+AdR4 | Administratorius gali blokuoti pasirinktą pirkėją | Būtinas || &#x2705;
+AdR5 | Administratorius gali atblokuoti užblokuotą pirkėją | Būtinas || &#x2705;
+AdR6 | Administratorius gali vykdyti užsakymą, t.y. keisti jo būsenas | Būtinas || &#x2705;
+AdR6.1 | Galimos užsakymo būsenos: priimtas (po pavykusio mokėjimo), renkamas, išsiųstas, pristatytas ||| &#x2705;
+AdR7 | Administratorius gali prisijungti kaip paprastas vartotojas naudodamas tą patį el. pašto adresą | Būtinas || &#x2705;
+PrR1 | Sistemoje yra galimybė peržiūrėti prekes | Būtinas || &#x2705;
+PrR2 | Prekės skirstomos į kategorijas | Pageidaujamas || &#x2705;
+PrR2.1 | Kategorijas konfigūruoja administratorius ||| &#x2705;
+PrR2.2 | Kiekviena kategorija gali turėti nulį ar daugiau subkategorijų ||| &#x2705;
+PrR2.3 | Ištrynus kategoriją, kuri turi vaikinių kategorijų, vaikinių kategorijų tėvu tampa ištrintos kategorijos tėvas. ||| &#x274C;
+PrR2.4 | Ištrynus kategoriją, kurioje yra produktų, produkto kategorija tampa ištrintos kategorijos tėvas. ||| &#x274C;
+PrR2.5 | Jei po kategorijos trynimo prekė nebeturi kategorijos, ji tampa nekategorizuojama ||| &#x274C;
+PrR3 | Prekės atvaizduojamos pagal kategorijas | Pageidaujamas || &#x2705;
+PrR4 | Jei sąraše prekių daug, prekių sąrašas skaidomas į puslapius | Būtinas | Kiek prekių per puslapį? Ar tas skaičiu fiksuotas ar jį galima keisti? | &#x2705;
+PrR5 | Galima filtruoti, kokios prekės atvaizduojamos | Būtinas | Kokie galimi filtrai? | &#x2705;
+PrR6 | Galima prekių sąrašą importuoti bei eksportuoti Excel formatu | Pageidaujamas || &#x2705;
+PrR6.1 | Vykdant prekių importą ar eksportą turi būti galima naudotis sistema (kurti, redaguoti prekes) | | | &#x2705;
+PrR6.2 | Jei importo metu įvyksta klaida, rodomas papildomas peržiūros bei redagavimo langas, leidžiantis patikslinti duomenis ||| &#x2705;
+PrR7 | Prekėms gali būti suteikiamos nuolaidos | Pageidaujamas | | &#x274C;
+PrR7.1 | Nuolaidos gali būti suteikiamos vienai prekei ||| &#x274C;
+PrR7.2 | Nuolaidos gali būti suteikiamos prekių grupei ||| &#x274C;
+PrR7.3 | Nuolaidos gali būti suteikiamos visoms prekėms ||| &#x274C;
+PrR7.4 | Nuolaida turi galiojimo pradžios ir pabaigos datas  ||| &#x274C;
+PrR7.5 | Nuolaida gali būti procentinė arba absoliuti ||| &#x274C;
+PrR7.6 | Jei prekei vienu metu yra sukurta daugiau nei viena nuolaida, galioja ta, kuri duoda mažiausią galutinę kainą ||| &#x274C;
+PrR8 | Prekės gali turėti požymius | Pageidaujamas || &#x2705;
+PrR8.1 | Prekės požymiai vienodi visai kategorijai ||| &#x231B;
+PrR9 | Šalia prekės aprašymo turi būti rodoma prekės nuotrauka | Pageidaujamas || &#x2705;
+BR1 | Vartotojo pirkinių krepšelis turi būti saugojamas ir pasiekiamas kituose įrenginiuose | Būtinas || &#x2705;
+BR2 | Svetainės dizainas turi būti pritaikytas mobiliems įrenginiams | Pageidaujamas || &#x231B;
+BR3 | Apsipirkimą turi būti galima įvertinti | Pageidaujamas || &#x2705;
+BR3.1 | Apsipirkimo vertinimą sudaro balas (nuo vieno iki penkių) bei laisvos formos tekstas ||| &#x2705;
+BR3.2 | Pirkėjui siūloma įvertinti apsipirkimą tada, kai jo užsakymo būsena pasikeičia į "pristatytas" ||| &#x2705;
+BR3.3 | Apsipirkimų įvertinimai rodomi tik administratoriaus puslapyje ||| &#x2705;
+BR3.4 | Pirkėjui atmetus pasiūlymą palikti atsiliepimą, daugiau šis pasiūlymas pirkėjui nebepateikiamas ||| &#x2705;
+BR4 | Puslapis pateikiamas lietuvių arba anglų kalba | Būtinas || &#x2705;
+BR5 | Kainos saugomos dviejų ženklų po kablelio tikslumu | Būtinas ||&#x2705;
+
 # Patikslinti reikalavimai (2018-03-20)
 Kodų prasmės:
 * `VaR` - vartotojo reikalavimas
