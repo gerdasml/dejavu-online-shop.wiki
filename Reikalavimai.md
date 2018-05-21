@@ -25,8 +25,8 @@ VaR4 | Vartotojas gali pirkti prekes, esančias jo krepšelyje | Būtinas ||&#x2
 VaR5 | Vartotojas gali peržiūrėti savo pirkimų istoriją | Būtinas ||&#x2705;
 VaR6 | Vartotoją turi būti galima unikaliai identifikuoti pagal jo elektroninio pašto adresą | Būtinas ||&#x2705;
 VaR7 | Vartotojas gali įdėti prekes į savo krepšelį bei jas iš ten išimti | Būtinas || &#x2705;
-VaR8 | Vartotojas nebūtinai turi būti prisijungęs, kad galėtų dėti prekes į krepšelį | Būtinas ||&#x274C;
-VaR9 | Prieš atliekant pirkimą vartotojas privalo prisijungti | Būtinas ||&#x274C;
+VaR8 | Vartotojas nebūtinai turi būti prisijungęs, kad galėtų dėti prekes į krepšelį | Būtinas ||&#x231B;
+VaR9 | Prieš atliekant pirkimą vartotojas privalo prisijungti | Būtinas ||&#x2705;
 AdR1 | Administratorius gali prisijungti prie sistemos naudodamas specialų svetainės adresą | Būtinas ||&#x2705;
 AdR2 | Administratorius gali peržiūrėti prekių sąrašą | Būtinas || &#x2705;
 AdR3 | Administratorius gali peržiūrėti pirkėjų (registruotų vartotojų) sąrašą | Būtinas || &#x2705;
