@@ -2,6 +2,8 @@
 * [2018-02-20](documents/2018_02_20_uzsakovo_atsakymai.docx)
 * [2018-03-13](documents/2018_03_13_uzsakovo_atsakymai.docx)
 * [2018-05-11](documents/2018_05_11_uzsakovo_atsakymai.docx)
+* [2018-05-18](documents/2018_05_18_uzsakovo_atsakymai.docx)
+    * [Pavyzdinis Excel dokumentas](documents/2018_05_18_uzsakovo_pavyzdinis_dokumentas.xlsx)
 
 # Patikslinti reikalavimai (2018-05-21)
 Kodų prasmės:
