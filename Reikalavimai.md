@@ -55,7 +55,7 @@ PrR5 | Galima filtruoti, kokios prekės atvaizduojamos | Būtinas | Kokie galimi
 PrR6 | Galima prekių sąrašą importuoti bei eksportuoti Excel formatu | Pageidaujamas || &#x2705;
 PrR6.1 | Vykdant prekių importą ar eksportą turi būti galima naudotis sistema (kurti, redaguoti prekes) | | | &#x2705;
 PrR6.2 | Jei importo metu įvyksta klaida, rodomas papildomas peržiūros bei redagavimo langas, leidžiantis patikslinti duomenis ||| &#x2705;
-PrR6.3 | Importuojant galima nurodyti URL iki paveikslėlio ||"Griežtų reikalavimų nuotraukų importavimui nėra, todėl jeigu liksime prie pirmo varianto irgi tinka."| &#x274C;
+PrR6.3 | Importuojant galima nurodyti URL iki paveikslėlio ||"Griežtų reikalavimų nuotraukų importavimui nėra, todėl jeigu liksime prie pirmo varianto irgi tinka."| &#x2705;
 PrR7 | Prekėms gali būti suteikiamos nuolaidos | Pageidaujamas | | &#x231B;
 PrR7.1 | Nuolaidos gali būti suteikiamos vienai prekei ||| &#x231B;
 PrR7.2 | Nuolaidos gali būti suteikiamos prekių grupei ||| &#x231B;
@@ -68,7 +68,7 @@ PrR8 | Prekės gali turėti požymius | Pageidaujamas || &#x2705;
 PrR8.1 | Prekės požymiai vienodi visai kategorijai ||| &#x2705;
 PrR9 | Šalia prekės aprašymo turi būti rodoma prekės nuotrauka | Pageidaujamas || &#x2705;
 BR1 | Vartotojo pirkinių krepšelis turi būti saugojamas ir pasiekiamas kituose įrenginiuose | Būtinas || &#x2705;
-BR2 | Svetainės dizainas turi būti pritaikytas mobiliems įrenginiams | Pageidaujamas || &#x231B;
+BR2 | Svetainės dizainas turi būti pritaikytas mobiliems įrenginiams | Pageidaujamas || &#x2705;
 BR3 | Apsipirkimą turi būti galima įvertinti | Pageidaujamas || &#x2705;
 BR3.1 | Apsipirkimo vertinimą sudaro balas (nuo vieno iki penkių) bei laisvos formos tekstas ||| &#x2705;
 BR3.2 | Pirkėjui siūloma įvertinti apsipirkimą tada, kai jo užsakymo būsena pasikeičia į "pristatytas" ||| &#x2705;
@@ -76,8 +76,8 @@ BR3.3 | Apsipirkimų įvertinimai rodomi tik administratoriaus puslapyje ||| &#x
 BR3.4 | Pirkėjui atmetus pasiūlymą palikti atsiliepimą, daugiau šis pasiūlymas pirkėjui nebepateikiamas ||| &#x2705;
 BR4 | Puslapis pateikiamas lietuvių arba anglų kalba | Būtinas || &#x2705;
 BR5 | Kainos saugomos dviejų ženklų po kablelio tikslumu | Būtinas ||&#x2705;
-BR6 | Atliekant pirkimą turi būti galimybė įvesti pristatymo informaciją |Būtinas||&#x274C;
-BR6.1 | Pristatymo informaciją sudaro pristatymo adresas ir gavėjo vardas bei pavardė |||&#x274C;
+BR6 | Atliekant pirkimą turi būti galimybė įvesti pristatymo informaciją |Būtinas||&#x2705;
+BR6.1 | Pristatymo informaciją sudaro pristatymo adresas ir gavėjo vardas bei pavardė |||&#x2705;
 BR6.2 | Vartotojas gali pasirinkti įvestą informaciją išsaugoti į savo profilį |||&#x274C;
 BR7 | Prekės yra rikiuojamos |||&#x274C;
 BR7.1 | Rikiavimo būdą galima pasirinkti vartotojui |||&#x274C;
