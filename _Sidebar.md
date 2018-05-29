@@ -16,6 +16,7 @@
     * [2018 05 08](./Komandos-susitikimų-protokolai%402018-05-08)
     * [2018 05 15](./Komandos-susitikimų-protokolai%402018-05-15)
     * [2018 05 22](./Komandos-susitikimų-protokolai%402018-05-22)
+	* [2018 05 29](./Komandos-susitikimų-protokolai%402018-05-29)
   * [Architektūra](./Architektūra)
     * [Moduliai](./Architektūra%40Moduliai)
   * [Duomenų bazė](./Duomenų-bazė)
