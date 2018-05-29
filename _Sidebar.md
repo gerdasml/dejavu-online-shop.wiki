@@ -21,6 +21,7 @@
   * [Duomenų bazė](./Duomenų-bazė)
   * [Maketai](./Maketai)
   * [Spalvų paletė](./Spalvų-paletė)
+  * [Testavimo planas](./Testavimas)
   * [2018-05-29 TSP ataskaita](./TSP-ataskaita)
 
 
